@@ -1,2 +1,5 @@
-# codeaibc-manahil-event-and-hall-booking-system
-Event and Hall Booking System by Manahil Fatima
+# Event and Hall Booking System
+
+Built by **Manahil Fatima** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/manahil/event-and-hall-booking-system/
